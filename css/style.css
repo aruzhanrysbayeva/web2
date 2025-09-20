@@ -1,0 +1,151 @@
+body {
+    background-color:lightpink ;
+}
+
+h2 {
+    font-size: 200%;
+    background-color: rgb(222, 148, 191);
+    color:rgb(155, 32, 110);
+    text-align: center
+}
+h3 {
+    font-size: 1.7rem;
+    color: rgb(108, 30, 69);
+}
+table, td,th {
+    border: 2px solid;
+    background-color: rgb(240, 165, 214); 
+    padding: 5px 
+} 
+img {
+    border-radius: 100px;
+    width: 160px;
+    height: 210px;
+    border: 5px solid;
+    border-color: rgb(225, 164, 197)
+}
+p {
+    color: deeppink;
+}
+
+.one {
+    color: black;
+    font-size: 1.3em;
+}
+
+#sec {
+    color: rgb(82, 19, 91);
+}
+
+.highlight {
+    font-family: cursive;
+    color:indigo;
+    border: 2px solid;
+
+}
+
+#main-heading {
+    font-size: 50px;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center; 
+    color:rgb(95, 14, 61);
+}
+
+.header{
+    padding: 10px;
+    border:5px solid;
+    border-color: rgb(155, 54, 128);
+
+}
+
+.main{
+    background-color: rgb(215, 155, 211);
+    border: 3px solid;
+    margin: 20px;
+    padding: 10px;
+}
+
+.footer{
+    color:palevioletred;
+    background-color: rgb(224, 173, 216);
+    padding: 10px;
+    margin-top: 10px;
+    border:3px dotted ;
+    border-radius: 20px;
+}
+
+
+form {
+    padding: 10px;
+    border:3px solid pink;
+    margin: 10px;
+    text-align: center;
+}
+
+ol{
+    padding: 20px;
+    border:5px solid;
+    margin: 10px;
+}
+ul{
+    padding: 20px;
+    border:5px solid;
+    margin: 10px;
+}
+
+.snow{
+    position: absolute;
+    top: 280px;
+    right: 50px;
+}
+
+
+.bir{
+
+    background-color: rgb(105, 36, 102);
+    height: 100px;
+    width: 100px;
+
+}
+
+.eki{
+
+    background-color: rgb(70, 12, 52);
+    height: 100px;
+    width: 100px;
+    position:relative;
+    left: 20px;
+    top: 20px;
+
+}
+
+.ush{
+
+    background-color: rgb(0, 0, 0);
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    right:50px;
+    top:1700px;
+
+} 
+
+
+
+.left {
+    margin-top: 200px;
+    width: 40%;
+    float: left;
+    background-color: lightblue;
+}
+
+.right {
+    margin-top: 200px;
+    width: 40%;
+    float: right;
+    background-color: lightcoral;
+}
+
+.clear{
+    clear: both;
+}
